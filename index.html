@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+```
+<audio id="music" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+    <h1>🎂 Happy Birthday My Love ❤️</h1>
+
+    <p>
+        🎯 Mission Date: 06 June 2026
+    </p>
+
+    <!-- LEVEL 1 -->
+
+    <div id="level1" class="level">
+
+        <h2>📸 Level 1: Memories</h2>
+
+        <img src="images/IMG1.jpg.jpeg" alt="">
+        <img src="images/IMG2.jpg.jpeg" alt="">
+        <img src="images/IMG3.jpg.jpeg" alt="">
+        <img src="images/IMG4.jpg.jpeg" alt="">
+        <img src="images/IMG5.jpg.jpeg" alt="">
+        <img src="images/IMG6.jpg.jpeg" alt="">
+        <img src="images/IMG7.jpg.jpeg" alt="">
+
+        <p>
+            ❤️ Every picture tells a story.
+            Every story reminds me how lucky I am to have you.
+
+            From our first memories to today,
+            every moment with you is special to me. ❤️
+        </p>
+
+        <button onclick="nextLevel(2)">
+            Continue ➜
+        </button>
+
+    </div>
+
+    <!-- LEVEL 2 -->
+
+    <div id="level2" class="level hidden">
+
+        <h2>❤️ Level 2: Reasons I Love You</h2>
+
+        <p id="reason">
+            Click the button below ❤️
+        </p>
+
+        <button onclick="showReason()">
+            Show Reason ❤️
+        </button>
+
+        <button onclick="nextLevel(3)">
+            Next Level ➜
+        </button>
+
+    </div>
+
+    <!-- LEVEL 3 -->
+
+    <div id="level3" class="level hidden">
+
+        <h2>🎮 Level 3: Quiz Time</h2>
+
+        <p>What is my favourite colour?</p>
+
+        <button onclick="correct()">Blue</button>
+
+        <button onclick="wrong()">Green</button>
+
+        <button onclick="wrong()">Red</button>
+
+        <p id="quizResult"></p>
+
+    </div>
+
+    <!-- LEVEL 4 -->
+
+    <div id="level4" class="level hidden">
+
+        <h2>🔐 Level 4: Secret Letter</h2>
+
+        <input
+            type="password"
+            id="pass"
+            placeholder="Enter our special date">
+
+        <br><br>
+
+        <button onclick="checkPassword()">
+            Unlock ❤️
+        </button>
+
+        <div id="letter" class="hidden">
+
+            <h3>💌 My Letter To You</h3>
+
+            <p id="typedLetter"></p>
+
+            <button onclick="nextLevel(5)">
+                Final Boss ➜
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- LEVEL 5 -->
+
+    <div id="level5" class="level hidden">
+
+        <h1>🏆 FINAL BOSS DEFEATED</h1>
+
+        <h2>🎂 HAPPY BIRTHDAY MY LOVE ❤️</h2>
+
+        <h3>
+            You completed every level...
+            but the truth is...
+            you won my heart long ago ❤️
+        </h3>
+
+        <div class="achievement">
+
+            🏆 ACHIEVEMENT UNLOCKED 🏆
+
+            <br><br>
+
+            ❤️ BEST BOYFRIEND EVER ❤️
+
+            <br><br>
+
+            ⭐ LOVE QUEST COMPLETED 100% ⭐
+
+        </div>
+
+        <p>
+            Thank you for every smile,
+            every laugh,
+            every memory,
+            and every moment.
+
+            You are one of the best things
+            that ever happened to me.
+
+            ❤️ Forever Yours ❤️
+        </p>
+
+        <button onclick="showSecret()">
+            ❤️ One Final Secret ❤️
+        </button>
+
+        <p id="finalSecret"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+```
+
+</body>
+
+</html>
